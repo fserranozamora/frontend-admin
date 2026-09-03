@@ -3,11 +3,25 @@ import { Link } from 'react-router-dom';
 
 const Footer = () => {
     return (
-        <footer className="main-footer">
-            <div className="float-right d-none d-sm-block">
+        // flex-column los alinea uno abajo del otro en móvil; flex-md-row los separa a los extremos en PC
+        <footer className="main-footer d-flex flex-column flex-md-row justify-content-md-between align-items-center text-center text-md-left py-3 px-3 gap-2" style={{ fontSize: '0.875rem' }}>
+            
+            {/* Sección de Copyright - Centrada en móviles, alineada a la izquierda en laptops */}
+            <div className="mb-2 mb-md-0 text-truncate max-w-100">
+                <strong>
+                    Copyright &copy; 2014-2026{' '}
+                    <Link to="https://adminlte.io" target="_blank" rel="noopener noreferrer" className="text-primary text-decoration-none">
+                        AdminLTE.io
+                    </Link>.
+                </strong>{' '}
+                <span className="text-muted d-block d-sm-inline">All rights reserved.</span>
+            </div>
+
+            {/* Sección de Versión - Centrada abajo en móviles, alineada a la derecha en laptops */}
+            <div className="text-muted">
                 <b>Version</b> 1.0.9
             </div>
-            <strong>Copyright © 2014-2026 <Link to={"https://adminlte.io"}>AdminLTE.io</Link>.</strong> All rights reserved.
+
         </footer>
     );
 }
