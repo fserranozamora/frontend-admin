@@ -9,7 +9,7 @@ const Footer = () => {
             {/* Sección de Copyright - Centrada en móviles, alineada a la izquierda en laptops */}
             <div className="mb-2 mb-md-0 text-truncate max-w-100">
                 <strong>
-                    Copyright &copy; 2014-2026{' '}
+                    Copyright &copy; 2014-{new Date().getFullYear()}{' '}
                     <Link to="https://adminlte.io" target="_blank" rel="noopener noreferrer" className="text-primary text-decoration-none">
                         AdminLTE.io
                     </Link>.
@@ -19,7 +19,7 @@ const Footer = () => {
 
             {/* Sección de Versión - Centrada abajo en móviles, alineada a la derecha en laptops */}
             <div className="text-muted">
-                <b>&nbsp;Version</b> 1.0.13
+                <b>&nbsp;Version</b> 1.0.14
             </div>
 
         </footer>
